@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2](https://github.com/fredrikaverpil/pr.nvim/compare/v2.1.1...v2.1.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **rumdl:** disable MD076 list item spacing ([#62](https://github.com/fredrikaverpil/pr.nvim/issues/62)) ([e7be709](https://github.com/fredrikaverpil/pr.nvim/commit/e7be709448775a701ff9254f932e77f2abd40b6f))
+
 ## [2.1.1](https://github.com/fredrikaverpil/pr.nvim/compare/v2.1.0...v2.1.1) (2026-04-06)
 
 
